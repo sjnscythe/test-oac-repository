@@ -1,5 +1,5 @@
 # GitHub Workflows for the test-oac-repository
-
+ 
 This directory contains GitHub Actions workflows that automate various tasks in this repository.
 
 ## Fork PR Handler Workflow
@@ -10,7 +10,7 @@ The `fork-pr-handler.yml` workflow is designed to handle Pull Requests from fork
 
 When you create a Pull Request from a forked repository, the following automated process happens:
 
-1. **Initial Scan**: 
+1. **Initial Scan**: .
    - The workflow checks your PR and leaves an initial comment acknowledging receipt
    - It verifies if your PR branch name doesn't conflict with existing branches in the main repository
    - It checks if your branch is in sync with the latest `main` branch
